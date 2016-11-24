@@ -1,5 +1,3 @@
-# Capturing LoRa signals using an RTL-SDR device
-
 This tutorial is intended for Software Defined Radio (SDR) beginners wishing to decode LoRa messages using gr-lora. We will be using a LoRa modem under our control in order to transmit messages, and an RTL-SDR to receive and display them back to the command line or Wireshark.
 
 ## Prerequisites
@@ -15,7 +13,7 @@ This tutorial is intended for Software Defined Radio (SDR) beginners wishing to 
 
 As the first step we will build the GRC flow graph. Create a new flowgraph by selecting File > New > WX GUI. Since we're using an RTL-SDR, use drag the "RTL-SDR Source" block from the block tree panel to the grid view. Create a variable "freq" and set it to 868e6. Now configure the RTL-SDR block to use "freq" as its "Ch0 frequency", and set the "samp_rate" variable to 1 Msps. Finally, connect a "WX GUI FFT Sink" block to the "RTL-SDR Source" block for now, and set "Baseband freq" to "freq". The flowgraph now looks like this:
 
-[Figure 1]
+![RTL-SDR setup](https://github.com/rpp0/gr-lora/blob/master/docs/wiki/tutorial01/sdrtut_step1.png)
 
 You can verify whether the LoRa modem is working correctly by transmitting a message at 868.1 MHz. If you have an RN2483 connected via serial over USB, you can do the following:
 
@@ -30,7 +28,6 @@ $ python
 
 A peak should appear centered at 868.1 MHz in the FFT plot during the transmission.
 
-
 ## Configure gr-lora
 
 Drag the "LoRa Receiver" block to the grid view. Configure it so that it matches the transmitter's configuration:
@@ -41,8 +38,7 @@ Drag the "LoRa Receiver" block to the grid view. Configure it so that it matches
 
 The flowgraph now looks like this:
 
-[Figure 2]
-
+![gr-lora setup](https://github.com/rpp0/gr-lora/blob/master/docs/wiki/tutorial01/sdrtut_step2.png)
 
 ## Run the flowgraph
 
@@ -54,4 +50,4 @@ Finally, run the flowgraph and transmit a message with the LoRa device.
 
 The output should be printed to the terminal as shown below
 
-[Figure 3]
+![Decoded LoRa message](https://github.com/rpp0/gr-lora/blob/master/docs/wiki/tutorial01/sdrtut_step3.png)
