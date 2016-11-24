@@ -51,3 +51,5 @@ Finally, run the flowgraph and transmit a message with the LoRa device.
 The output should be printed to the terminal as shown below
 
 ![Decoded LoRa message](https://github.com/rpp0/gr-lora/blob/master/docs/wiki/tutorial01/sdrtut_step3.png)
+
+You can also use a "Message Wireshark Sink" block and connect it to the "frames" output port of the "LoRa Receiver" block to send the LoRa frame payload to a UDP socket. This way, the frame payloads can be inspected in Wireshark, or they can be processed further by another application.
