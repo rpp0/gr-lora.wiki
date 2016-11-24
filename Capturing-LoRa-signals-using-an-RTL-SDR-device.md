@@ -39,6 +39,10 @@ Drag the "LoRa Receiver" block to the grid view. Configure it so that it matches
 - Frequency: freq
 - Offset: 868.1e6 - freq
 
+The flowgraph now looks like this:
+
+[Figure 2]
+
 
 ## Run the flowgraph
 
@@ -50,4 +54,4 @@ Finally, run the flowgraph and transmit a message with the LoRa device.
 
 The output should be printed to the terminal as shown below
 
-[Figure 2]
+[Figure 3]
