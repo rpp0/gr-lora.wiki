@@ -1,4 +1,4 @@
-# Index
+Welcome to the gr-lora Wiki! 
 
 ## Tutorials
 
