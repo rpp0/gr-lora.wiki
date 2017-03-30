@@ -35,6 +35,9 @@ Drag the "LoRa Receiver" block to the grid view. Configure it so that it matches
 - Sample rate: samp_rate
 - Frequency: freq
 - Offset: 868.1e6 - freq
+- Detection threshold: 0.01
+
+The detection threshold must be larger than the complex magnitude of noise. `0.01` should be fine in normal cases when the received signal is relatively strong. When capturing with an USRP, the signal strength is usually much lower and the threshold should reflect this.
 
 The flowgraph now looks like this:
 
