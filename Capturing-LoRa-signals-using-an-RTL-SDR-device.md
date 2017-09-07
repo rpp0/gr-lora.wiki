@@ -1,3 +1,5 @@
+*Note: this tutorial is outdated*
+
 This tutorial is intended for Software Defined Radio (SDR) beginners wishing to decode LoRa messages using gr-lora. We will be using a LoRa modem under our control in order to transmit messages, and an RTL-SDR to receive and display them back to the command line or Wireshark.
 
 ## Prerequisites
