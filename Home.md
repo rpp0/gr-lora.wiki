@@ -2,7 +2,7 @@ Welcome to the gr-lora wiki!
 
 ## Tutorials
 
-- [Capturing LoRa signals using an RTL-SDR device](Capturing-LoRa-signals-using-an-RTL-SDR-device) (slightly outdated)
+- [Capturing LoRa signals using an RTL-SDR device](Capturing-LoRa-signals-using-an-RTL-SDR-device)
 
 ## Help
 
