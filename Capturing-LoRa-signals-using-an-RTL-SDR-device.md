@@ -39,9 +39,6 @@ It is now time to set up the receiver. Drag the `LoRa Receiver` block to the gri
 - `Sample rate`: samp_rate
 - `Frequency`: capture_freq
 - `Channel list`: [868.1e6 + offset]
-- `Detection threshold`: 0.002
-
-The detection threshold must be larger than the complex magnitude of noise. `0.002` should be fine in normal cases when the received signal is relatively strong. 
 
 The flowgraph now looks like this:
 
