@@ -15,6 +15,7 @@ If the answer to all of these questions is yes, then the error should be resolve
 GNU Radio overflow errors at runtime
 ------------------------------------
 Overflow errors occur when more samples are produced than your machine can process. This will result in samples being discarded, and hence decoding errors. GNU Radio will print ```OOOOOO``` to the console when an overflow occurs. Here are several measures that you can take to mitigate this issue:
+- Write the samples to file first, and then use a ```File Source``` with ```Throttle```.
 - Decrease the sampling rate of the SDR: decreasing the sample rate reduces the available bandwidth and thus the ability to decode multiple channels simultaneously, but it also reduces the CPU load.
 - Decrease the oversampling ratio (OSR) of the ```LoRa Receiver``` block: decreasing the OSR reduces CPU load at the cost of time resolution. Some packets may not decode correctly.
 - Upgrade your hardware: more processing power will increase the rate at which samples can be consumed.
